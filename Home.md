@@ -10,7 +10,7 @@
 - MongoDB Atlas ([sign up](https://www.mongodb.com/cloud/atlas/signup)).
 - A Vercel account ([sign up](https://vercel.com/)).
 - NodeJS 18+ (npm and npx)
-- NexJS 13 (Pages Router vs. App Router)
+- NexJS 14 (Pages Router vs. App Router)
 - [Sample Mflix Dataset](https://www.mongodb.com/docs/atlas/sample-data/sample-mflix/)
 
 
