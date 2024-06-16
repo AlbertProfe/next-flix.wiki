@@ -48,7 +48,34 @@ NextJS:
 
 **Prefetching**: The Link component, used to link together different pages, supports a prefetch prop which automatically prefetches page resources (including code missing due to code splitting) in the background.
 
+## Create project
 
+```js
+npx create-next-app --example with-mongodb mflix
+cd mflix
+npm install
+npm run dev
+```
+
+
+# MongoDB
+
+## Mongo connection
+
+> Remember to provide app access to mongoDB by **DatabaseAcces and Network Access**
+
+we'll find an `env.local.example` file. Let's rename this file to **env.local** and open it.
+This file contains one property that we'll need to fill out: `MONGODB_URI=<<<<<<<<`.
+
+user: albert
+password: 1111
+appId: 0b8fdd
+db: sample_mflix
+appName: ClusterTest
+
+> MONGODB_URI=mongodb+srv://albert:1111@clustertest.0b8fdd.mongodb.net/sample_mflix?retryWrites=true&w=majority&appName=ClusterTest
+
+##
 
 # Code
 
