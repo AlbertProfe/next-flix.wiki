@@ -11,6 +11,7 @@
 - A Vercel account ([sign up](https://vercel.com/)).
 - NodeJS 18+.
 - npm and npx.
+- [Sample Mflix Dataset](https://www.mongodb.com/docs/atlas/sample-data/sample-mflix/)
 
 
 **References**
