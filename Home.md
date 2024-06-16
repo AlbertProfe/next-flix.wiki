@@ -111,10 +111,15 @@ export default async (req: NextApiRequest, res: NextApiResponse) => {
 # Output
 
 
+`http://localhost:3000/`
+
+![image](https://github.com/AlbertProfe/next-flix/assets/20115148/79a0c751-034c-4e8b-921b-8b5a34de0a1a)
+
+
 `http://localhost:3000/api/movies`
 
 ![image](https://github.com/AlbertProfe/next-flix/assets/20115148/9e4bc7ee-78bf-4751-bb17-ddce08c1918f)
 
 
-# Output
+
 
