@@ -8,9 +8,10 @@
 # Tech stack
 
 - MongoDB Atlas ([sign up](https://www.mongodb.com/cloud/atlas/signup)).
-- A Vercel account ([sign u](https://vercel.com/)).
+- A Vercel account ([sign up](https://vercel.com/)).
 - NodeJS 18+.
 - npm and npx.
+
 
 **References**
 
@@ -27,6 +28,21 @@ NextJS:
 
 
 # NextJS
+
+> [!NOTE]
+> Next.js is a React-based framework for building modern web applications. The framework adds a lot of powerful features — such as server-side rendering, automatic code splitting, and incremental static regeneration — that make it easy to build, scalable, and production-ready apps.
+
+## Features NextJS 
+
+
+**Hot Code Reloading**: Next.js reloads the page when it detects any change saved to disk.
+**Automatic Routing**: Any URL is mapped to the filesystem, to files put in the pages folder, and you don't need any configuration (you have customization options of course).
+**Single File Components**: Using styled-jsx, completely integrated as built by the same team, it's trivial to add styles scoped to the component.
+**Server Rendering**: You can render React components on the server side, before sending the HTML to the client.
+**Automatic Code Splitting**: Pages are rendered with just the libraries and JavaScript that they need, no more. Instead of generating one single JavaScript file containing all the app code, the app is broken up automatically by Next.js in several different resources.
+**Prefetching**: The Link component, used to link together different pages, supports a prefetch prop which automatically prefetches page resources (including code missing due to code splitting) in the background.
+
+
 
 # Code
 
