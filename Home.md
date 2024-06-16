@@ -9,8 +9,8 @@
 
 - MongoDB Atlas ([sign up](https://www.mongodb.com/cloud/atlas/signup)).
 - A Vercel account ([sign up](https://vercel.com/)).
-- NodeJS 18+.
-- npm and npx.
+- NodeJS 18+ (npm and npx)
+- NexJS 13 (Pages Router vs. App Router)
 - [Sample Mflix Dataset](https://www.mongodb.com/docs/atlas/sample-data/sample-mflix/)
 
 
@@ -19,7 +19,7 @@
 NextJS:
 
 - [Start building with Next.js](https://nextjs.org/learn)
-
+- [Integrate MongoDB & Next.js App](https://www.mongodb.com/developer/languages/javascript/nextjs-with-mongodb/)
 
 
 # Tree-folder
