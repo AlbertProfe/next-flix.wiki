@@ -36,7 +36,6 @@ A basic Next.js project structure for a tree folder project with MongoDB integra
 5. `node_modules`: This folder contains all the project dependencies installed via npm.
 6. `public`: This directory contains static files that you want to be served directly by the server.
 7. `types`: This folder is used to store TypeScript definition files (with MongoDB & `mongodb.d.ts` file): here to define the types for your MongoDB models.
-8. Additionally, you would need to install and configure the MongoDB driver (like `mongodb` or `mongoose`) in your project, and set up a connection to your MongoDB database in a separate file, often in the root directory or in a `database` folder.
 
 
 # NextJS
