@@ -27,6 +27,17 @@ NextJS:
 ![image](https://github.com/AlbertProfe/next-flix/assets/20115148/b4db9ca4-b9df-41d5-8fc1-25605a020387)
 
 
+A basic Next.js project structure for a tree folder project with MongoDB integration would include the following directories:
+
+1. `.next`: This is a generated folder that contains the build output of your Next.js application.
+2. `lib`: This folder is used to store utility functions and classes that can be reused across your application.
+3. `pages`: This is the core of Next.js. Each file inside this directory is treated as a route. For example, `pages/index.js` maps to the `/` route.
+4. `pages/api`: This directory allows you to create API routes. Each file inside this directory exports a default function that will be treated as a serverless function.
+5. `node_modules`: This folder contains all the project dependencies installed via npm.
+6. `public`: This directory contains static files that you want to be served directly by the server.
+7. `types`: This folder is used to store TypeScript definition files (with MongoDB & `mongodb.d.ts` file): here to define the types for your MongoDB models.
+8. Additionally, you would need to install and configure the MongoDB driver (like `mongodb` or `mongoose`) in your project, and set up a connection to your MongoDB database in a separate file, often in the root directory or in a `database` folder.
+
 
 # NextJS
 
