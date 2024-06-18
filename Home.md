@@ -63,8 +63,10 @@ A basic Next.js project structure for a tree folder project with MongoDB integra
 ## Create a project
 
 ```js
-npx create-next-app --example with-mongodb mflix
-cd mflix
+//npx create-next-app --example with-mongodb mflix
+//cd mflix
+npx create-next-app --example with-mongodb next-flix
+cd next-flix
 npm install
 npm run dev
 ```
