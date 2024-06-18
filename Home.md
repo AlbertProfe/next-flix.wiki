@@ -172,6 +172,9 @@ export default async (req: NextApiRequest, res: NextApiResponse) => {
 
 ## Code Execution at Server and Client
 
+- [Data Fetching](https://nextjs.org/docs/pages/building-your-application/data-fetching)
+- [getServerSideProps()](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-server-side-props)
+
 > [!NOTE]
 > In Next.js with TypeScript (TSX), `interfaces` define **the structure of data objects, ensuring type safety**.
 
