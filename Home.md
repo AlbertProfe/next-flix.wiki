@@ -21,6 +21,7 @@ NextJS:
 - [Start building with Next.js](https://nextjs.org/learn)
 - [Integrate MongoDB & Next.js App](https://www.mongodb.com/developer/languages/javascript/nextjs-with-mongodb/)
 - [Build an Inventory Management System Using MongoDB Atlas](https://www.mongodb.com/developer/products/atlas/build-inventory-management-system-using-mongodb-atlas/)
+- [Create a Twitter Clone using Next.js, MongoDB, Auth0, & Deploy to Vercel](https://www.mongodb.com/developer/videos/create-a-twitter-clone-using-next-js--mongodb--auth0-----deploy-to-vercel/)
 
 
 # Tree-folder
