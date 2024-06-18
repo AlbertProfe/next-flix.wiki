@@ -20,6 +20,7 @@ NextJS:
 
 - [Start building with Next.js](https://nextjs.org/learn)
 - [Integrate MongoDB & Next.js App](https://www.mongodb.com/developer/languages/javascript/nextjs-with-mongodb/)
+- [Build an Inventory Management System Using MongoDB Atlas](https://www.mongodb.com/developer/products/atlas/build-inventory-management-system-using-mongodb-atlas/)
 
 
 # Tree-folder
@@ -58,7 +59,7 @@ A basic Next.js project structure for a tree folder project with MongoDB integra
 
 **Prefetching**: The Link component, used to link together different pages, supports a prefetch prop which automatically prefetches page resources (including code missing due to code splitting) in the background.
 
-## Create project
+## Create a project
 
 ```js
 npx create-next-app --example with-mongodb mflix
@@ -142,6 +143,88 @@ export default async (req: NextApiRequest, res: NextApiResponse) => {
     }
 }
 ```
+### Code Execution at Server and Client
+
+````js
+import clientPromise from "../lib/mongodb";
+import { GetServerSideProps } from 'next';
+
+
+interface Movie {
+   _id: string;
+   title: string;
+   metacritic: number;
+   plot: string;
+}
+
+
+interface MoviesProps {
+   movies: Movie[];
+}
+
+
+const Movies: React.FC<MoviesProps> = ({ movies }) => {
+   return (
+       <div>
+           <h1>Top 20 Movies of All Time</h1>
+           <p>
+               <small>(According to Metacritic)</small>
+           </p>
+           <ul>
+               {movies.map((movie) => (
+                   <li key={movie._id}>
+                       <h2>{movie.title}</h2>
+                       <h3>{movie.metacritic}</h3>
+                       <p>{movie.plot}</p>
+                   </li>
+               ))}
+           </ul>
+       </div>
+   );
+};
+
+
+export default Movies;
+
+
+export const getServerSideProps: GetServerSideProps = async () => {
+   try {
+       const client = await clientPromise;
+       const db = client.db("sample_mflix");
+       const movies = await db
+           .collection("movies")
+           .find({})
+           .sort({ metacritic: -1 })
+           .limit(20)
+           .toArray();
+       return {
+           props: { movies: JSON.parse(JSON.stringify(movies)) },
+       };
+   } catch (e) {
+       console.error(e);
+       return { props: { movies: [] } };
+   }
+};
+````
+
+The code can be divided into two parts based on **where they are executed:**
+
+**Server-side Execution**:
+
+- The `getServerSideProps()` function is executed **on the server side**.
+- This function is a special Next.js function that runs** on the server for every request** and is used to **fetch data before rendering the page**.
+- It fetches the necessary data from the MongoDB database and passes it to the React component as **[props](https://hevodata.com/learn/next-js-mongodb-connection/).**
+- The server-side code is responsible for connecting to the `MongoDB` database, fetching the top 10 movies based on their metacritic score, and passing the fetched movies as props to the `Movies` [component](https://hevodata.com/learn/next-js-mongodb-connection/).
+
+**Client-side Execution:**
+- The `Movies` component, which renders the list of movies, is executed **on the client side**.
+- This component receives the movie data **as props from the server** and renders it in the [browser](https://hevodata.com/learn/next-js-mongodb-connection/).
+
+
+> The `getServerSideProps()` function is executed on the server side because it needs to fetch data from the MongoDB database before the page is rendered. This ensures that the page is pre-populated with the necessary data when it is served to the client. On the other hand, the Movies component is executed on the client side because it is responsible for rendering the fetched movie data in the user's browser.
+
+The `clientPromise` is used to establish a connection to the MongoDB database. It is imported from the lib/mongodb module and is awaited to get the client instance, which is then used to [interact with the database](https://hevodata.com/learn/next-js-mongodb-connection/).
+
 
 
 # Output
