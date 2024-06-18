@@ -109,7 +109,7 @@ The server API handles a GET request to fetch the top 10 movies from a `MongoDB`
 This server-side API provides secure and efficient **data fetching.**
 
 
-within pages/api/ create **movies.tsx**
+> within pages/api/ create **movies.tsx**
 
 `pages/api/movies.tsx`
 
@@ -140,7 +140,7 @@ export default async (req: NextApiRequest, res: NextApiResponse) => {
 
 </details>
 
-within pages/api/ create **comments.tsx**
+> within pages/api/ create **comments.tsx**
 
 `pages/api/comments.tsx`
 
