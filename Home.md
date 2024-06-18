@@ -98,6 +98,10 @@ within pages/api/ create **movies.tsx**
 
 `pages/api/movies.tsx`
 
+
+<details>
+    <summary>pages/api/Movies.tsx api</summary>
+
 ```jsx
 import clientPromise from "../../lib/mongodb";
 import { NextApiRequest, NextApiResponse } from 'next';
@@ -119,9 +123,15 @@ export default async (req: NextApiRequest, res: NextApiResponse) => {
 }
 ```
 
+</details>
+
 within pages/api/ create **comments.tsx**
 
 `pages/api/comments.tsx`
+
+
+<details>
+    <summary>pages/api/Comments.tsx api</summary>
 
 ```jsx
 import clientPromise from "../../lib/mongodb";
@@ -143,7 +153,13 @@ export default async (req: NextApiRequest, res: NextApiResponse) => {
     }
 }
 ```
-### Code Execution at Server and Client
+</details>
+
+## Code Execution at Server and Client
+
+
+<details>
+    <summary>>pages/Movies.tsx server & render</summary>
 
 ````js
 import clientPromise from "../lib/mongodb";
@@ -206,6 +222,7 @@ export const getServerSideProps: GetServerSideProps = async () => {
    }
 };
 ````
+</details>
 
 The code can be divided into two parts based on **where they are executed:**
 
