@@ -97,6 +97,18 @@ appName: ClusterTest
 
 ## API call function
 
+`Next.js` uses the **server API to handle backend logic**, such as database queries, within the framework. 
+
+The server API handles a GET request to fetch the top 10 movies from a `MongoDB` `collection`. Here's how it works:
+
+1. The `clientPromise` retrieves the `MongoDB` client.
+2. The client connects to the "sample_mflix" database.
+3. A query is made to the `movies` collection, sorting by the `metacritic` score and limiting the results to 10.
+4. The results are sent as a `JSON` response **to the client.**
+
+This server-side API provides secure and efficient **data fetching.**
+
+
 within pages/api/ create **movies.tsx**
 
 `pages/api/movies.tsx`
