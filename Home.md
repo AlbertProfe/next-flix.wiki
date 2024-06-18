@@ -158,9 +158,13 @@ export default async (req: NextApiRequest, res: NextApiResponse) => {
 
 ## Code Execution at Server and Client
 
+> [!NOTE]
+> In Next.js with TypeScript (TSX), `interfaces` define **the structure of data objects, ensuring type safety**.
+
+For example, `interface` `Movie` describes a **movie object**, while `interface` `MoviesProps` specifies a component `prop` holding an array of `movies`. This prevents type errors and enhances code readability and maintainability.
 
 <details>
-    <summary>>pages/Movies.tsx server & render</summary>
+    <summary>pages/Movies.tsx server & render</summary>
 
 ````js
 import clientPromise from "../lib/mongodb";
