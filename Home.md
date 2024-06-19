@@ -12,6 +12,7 @@
 - NodeJS 18+ (npm and npx)
 - NexJS 14 (Pages Router vs. App Router)
 - [Sample Mflix Dataset](https://www.mongodb.com/docs/atlas/sample-data/sample-mflix/)
+- Using for routing `pages`
 
 
 **References**
