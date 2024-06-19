@@ -101,7 +101,7 @@ appName: ClusterTest
 
 # Data Fetching strategies
 
-1. API Route
+1. [API Route](https://nextjs.org/docs/pages/building-your-application/routing/api-routes)
 2. Next.js static generation (Server Side Rendering)
 3. [getServerSideProps()](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-server-side-props)
 4. [Client Side Fetching](https://nextjs.org/docs/pages/building-your-application/data-fetching/client-side)
