@@ -19,6 +19,7 @@
 
 NextJS:
 
+- [NextJS docs](https://nextjs.org/docs)
 - [Start building with Next.js](https://nextjs.org/learn)
 - [Integrate MongoDB & Next.js App](https://www.mongodb.com/developer/languages/javascript/nextjs-with-mongodb/)
 - [Build an Inventory Management System Using MongoDB Atlas](https://www.mongodb.com/developer/products/atlas/build-inventory-management-system-using-mongodb-atlas/)
