@@ -99,7 +99,7 @@ appName: ClusterTest
 ![image](https://github.com/AlbertProfe/next-flix/assets/20115148/187b76eb-65a2-47e3-8f48-af6c4da896f9)
 
 
-# Data Fetching strategies
+# Data Fetching strategies/tools
 
 1. [API Route](https://nextjs.org/docs/pages/building-your-application/routing/api-routes)
 2. Next.js static generation (Server Side Rendering)
