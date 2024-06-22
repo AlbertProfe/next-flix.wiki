@@ -118,6 +118,8 @@ appName: ClusterTest
 
 # Code
 
+- [3 commmits](https://github.com/AlbertProfe/next-flix/commits/master/), each one for approach. The **Client Side Fetching** approach is the React classical fetching data technique just for the client-side seen in other [labs](https://github.com/AlbertProfe/Chat/wiki).
+
 ## API call function
 
 `Next.js` uses the **server API to handle backend logic**, such as database queries, within the framework. 
