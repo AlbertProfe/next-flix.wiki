@@ -291,7 +291,16 @@ The `clientPromise` is used to establish a connection to the MongoDB database. I
 - [Data Fetching](https://nextjs.org/docs/pages/building-your-application/data-fetching)
 - [getStaticProps()](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-static-props)
 
-This approach fetches and renders the top 1000 movies on the server side using Next.js. Server-side rendering (SSR) happens at the server level, sending fully-formed HTML to the client. This approach improves SEO, as search engines can index the content more easily. It also enhances performance by reducing the initial load time, as the client doesn't need to process JavaScript to render the page. The getStaticProps function connects to MongoDB, retrieves movie data, and passes it to the Top component for rendering. The component then displays the movies as a list with their titles, Metacritic scores, and plots.
+> This approach fetches and renders the top 1000 movies on the server side using Next.js.
+
+**Server-side rendering (SSR) happens at the server level, sending fully-formed HTML to the client.**
+
+This approach:
+
+- improves SEO, as search engines can index the content more easily.
+- It also enhances performance by reducing the initial load time, as the client doesn't need to process JavaScript to render the page.
+
+The `getStaticProps` function **connects to MongoDB, retrieves movie data, and passes it to the Top component for rendering**. The component then displays the movies as a list with their titles, Metacritic scores, and plots.
 
 <details>
     <summary>pages/movies-static.tsx server & render</summary>
