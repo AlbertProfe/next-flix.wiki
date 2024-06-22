@@ -109,18 +109,18 @@ appName: ClusterTest
 ![image](https://github.com/AlbertProfe/next-flix/assets/20115148/187b76eb-65a2-47e3-8f48-af6c4da896f9)
 
 
-# Data Fetching strategies/tools
+# Data Fetching strategies/tools 
 
-1. [API Route](https://nextjs.org/docs/pages/building-your-application/routing/api-routes)
-2. Next.js static generation (Server Side Rendering): [getStaticProps()](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-static-props)
-3. [getServerSideProps()](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-server-side-props)
+1. API call function: [API Route](https://nextjs.org/docs/pages/building-your-application/routing/api-routes)
+2. Code Execution at Server and Client: [getServerSideProps()](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-server-side-props)
+3. Next.js static generation (Server Side Rendering): [getStaticProps()](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-static-props)
 4. [Client Side Fetching](https://nextjs.org/docs/pages/building-your-application/data-fetching/client-side)
 
-# Code
 
 - [3 commits](https://github.com/AlbertProfe/next-flix/commits/master/), each one for approach, less the (4) approach, not programmed in this lab.
 
 The **Client Side Fetching** approach is the React classical fetching data technique for the client-side seen in other [labs](https://github.com/AlbertProfe/Chat/wiki).
+
 
 ## API call function
 
