@@ -4,6 +4,7 @@
 - Connect server **NextJS** to mongoDB
 - `server NextJS` publish `API movies`
 - `client NextJS` consumes `API movies`
+- client/server side rendering and data fetching
 
 # Tech stack
 
