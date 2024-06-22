@@ -382,12 +382,7 @@ export const getStaticProps: GetStaticProps<TopProps> = async () => {
 
 ![image](https://github.com/AlbertProfe/next-flix/assets/20115148/72ec0401-a579-4401-846a-e69c66fbc9b0)
 
+![image](https://github.com/AlbertProfe/next-flix/assets/20115148/5c6ce9d3-e672-4a9f-9589-f05abc199944)
+
 ![image](https://github.com/AlbertProfe/next-flix/assets/20115148/efdea96a-96b6-4c51-b319-8418dcb5e287)
-
-![image](https://github.com/AlbertProfe/next-flix/assets/20115148/76315665-de42-4b60-80fb-ee46dae11ed4)
-
-
-
-
-
 
