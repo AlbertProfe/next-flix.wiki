@@ -26,9 +26,16 @@ NextJS:
 - [Create a Twitter Clone using Next.js, MongoDB, Auth0, & Deploy to Vercel](https://www.mongodb.com/developer/videos/create-a-twitter-clone-using-next-js--mongodb--auth0-----deploy-to-vercel/)
 
 
+
 # Tree-folder
 
+Initial state:
+
 ![image](https://github.com/AlbertProfe/next-flix/assets/20115148/b4db9ca4-b9df-41d5-8fc1-25605a020387)
+
+Final state:
+
+![image](https://github.com/AlbertProfe/next-flix/assets/20115148/57b5cfb7-2dfd-4943-98b6-11dc6c744a72)
 
 
 A basic Next.js project structure for a tree folder project with MongoDB integration would include the following directories:
@@ -104,7 +111,7 @@ appName: ClusterTest
 # Data Fetching strategies/tools
 
 1. [API Route](https://nextjs.org/docs/pages/building-your-application/routing/api-routes)
-2. Next.js static generation (Server Side Rendering)
+2. Next.js static generation (Server Side Rendering): [getStaticProps()](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-static-props)
 3. [getServerSideProps()](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-server-side-props)
 4. [Client Side Fetching](https://nextjs.org/docs/pages/building-your-application/data-fetching/client-side)
 
@@ -279,6 +286,85 @@ The code can be divided into two parts based on **where they are executed:**
 
 The `clientPromise` is used to establish a connection to the MongoDB database. It is imported from the lib/mongodb module and is awaited to get the client instance, which is then used to [interact with the database](https://hevodata.com/learn/next-js-mongodb-connection/).
 
+## Server side static generation
+
+- [Data Fetching](https://nextjs.org/docs/pages/building-your-application/data-fetching)
+- [getStaticProps()](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-static-props)
+
+This approach fetches and renders the top 1000 movies on the server side using Next.js. Server-side rendering (SSR) happens at the server level, sending fully-formed HTML to the client. This approach improves SEO, as search engines can index the content more easily. It also enhances performance by reducing the initial load time, as the client doesn't need to process JavaScript to render the page. The getStaticProps function connects to MongoDB, retrieves movie data, and passes it to the Top component for rendering. The component then displays the movies as a list with their titles, Metacritic scores, and plots.
+
+<details>
+    <summary>pages/movies-static.tsx server & render</summary>
+
+````js
+import { ObjectId } from "mongodb";
+import clientPromise from "../lib/mongodb";
+import { GetStaticProps } from "next";
+
+
+interface Movie {
+   _id: ObjectId;
+   title: string;
+   metacritic: number;
+   plot: string;
+}
+
+
+interface TopProps {
+   movies: Movie[];
+}
+
+
+export default function Top({ movies }: TopProps) {
+   return (
+       <div>
+           <h1>Top 1000 Movies of All Time</h1>
+           <p>
+               <small>(According to Metacritic)</small>
+           </p>
+           <ul>
+               {movies.map((movie) => (
+                   <li key={movie._id.toString()}>
+                       <h2>{movie.title}</h2>
+                       <h3>{movie.metacritic}</h3>
+                       <p>{movie.plot}</p>
+                   </li>
+               ))}
+           </ul>
+       </div>
+   );
+}
+
+
+export const getStaticProps: GetStaticProps<TopProps> = async () => {
+   try {
+       const client = await clientPromise;
+
+
+       const db = client.db("sample_mflix");
+
+
+       const movies = await db
+           .collection("movies")
+           .find({})
+           .sort({ metacritic: -1 })
+           .limit(1000)
+           .toArray();
+
+
+       return {
+           props: { movies: JSON.parse(JSON.stringify(movies)) },
+       };
+   } catch (e) {
+       console.error(e);
+       return {
+           props: { movies: [] },
+       };
+   }
+};
+
+````
+</details>
 
 
 # Output
@@ -292,6 +378,15 @@ The `clientPromise` is used to establish a connection to the MongoDB database. I
 `http://localhost:3000/api/movies`
 
 ![image](https://github.com/AlbertProfe/next-flix/assets/20115148/9e4bc7ee-78bf-4751-bb17-ddce08c1918f)
+
+
+![image](https://github.com/AlbertProfe/next-flix/assets/20115148/72ec0401-a579-4401-846a-e69c66fbc9b0)
+
+![image](https://github.com/AlbertProfe/next-flix/assets/20115148/efdea96a-96b6-4c51-b319-8418dcb5e287)
+
+![image](https://github.com/AlbertProfe/next-flix/assets/20115148/76315665-de42-4b60-80fb-ee46dae11ed4)
+
+
 
 
 
