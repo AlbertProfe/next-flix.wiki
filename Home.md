@@ -118,9 +118,9 @@ appName: ClusterTest
 4. [Client Side Fetching](https://nextjs.org/docs/pages/building-your-application/data-fetching/client-side)
 
 
-- [3 commits](https://github.com/AlbertProfe/next-flix/commits/master/), each one for approach, less the (4) approach, not programmed in this lab.
+- [4 commits](https://github.com/AlbertProfe/next-flix/commits/master/), each one for approach,
 
-The **Client Side Fetching** approach is the React classical fetching data technique for the client-side seen in other [labs](https://github.com/AlbertProfe/Chat/wiki).
+
 
 
 ## API call function
@@ -382,6 +382,79 @@ export const getStaticProps: GetStaticProps<TopProps> = async () => {
 </details>
 
 
+## Client Side Fetching
+
+The **Client Side Fetching** approach is the React classical fetching data technique for the client-side seen in other [labs](https://github.com/AlbertProfe/Chat/wiki).
+
+This client component does the following:
+
+1. It defines a `Movie` interface to type the movie data.
+2. It uses the `useState` hook to manage the state of the movies, loading status, and any potential errors.
+3. It uses the `useEffect` hook to fetch the data from the `/api/movies` endpoint when the component loads.
+4. It handles loading and error states.
+5. Once the data is loaded, it renders the list of movies according to the specified format.
+
+
+<details>
+    <summary>pages/movies-client.tsx server & render</summary>
+
+````js
+import { useState, useEffect } from 'react';
+
+interface Movie {
+  _id: string;
+  title: string;
+  metacritic: number;
+  plot: string;
+}
+
+export default function MoviesClient() {
+  const [movies, setMovies] = useState<Movie[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    fetch('/api/movies')
+      .then(response => {
+        if (!response.ok) {
+          throw new Error('Failed to fetch data');
+        }
+        return response.json();
+      })
+      .then(data => {
+        setMovies(data);
+        setIsLoading(false);
+      })
+      .catch(error => {
+        setError(error.message);
+        setIsLoading(false);
+      });
+  }, []);
+
+  if (isLoading) return <div>Loading...</div>;
+  if (error) return <div>Error: {error}</div>;
+
+  return (
+    <div>
+      <h1>Top 10 Movies of All Time</h1>
+      <p>
+        <small>(According to Metacritic)</small>
+      </p>
+      <ul>
+        {movies.map((movie) => (
+          <li key={movie._id}>
+            <h2>{movie.title}</h2>
+            <h3>Metacritic Score: {movie.metacritic}</h3>
+            <p>{movie.plot}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+````
+</details>
+
 # Output
 
 
@@ -406,3 +479,6 @@ export const getStaticProps: GetStaticProps<TopProps> = async () => {
 
 ![image](https://github.com/AlbertProfe/next-flix/assets/20115148/efdea96a-96b6-4c51-b319-8418dcb5e287)
 
+`http://localhost:3000/movies-client`
+
+![image](https://github.com/AlbertProfe/next-flix/assets/20115148/0553a3be-d205-4f7c-bbd9-ca7a546ef05c)
