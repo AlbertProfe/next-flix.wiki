@@ -121,7 +121,7 @@ appName: ClusterTest
 4. [Client Side Fetching](https://nextjs.org/docs/pages/building-your-application/data-fetching/client-side)
 
 
-- [4 commits](https://github.com/AlbertProfe/next-flix/commits/master/), each one for approach.
+- [4 commits](https://github.com/AlbertProfe/next-flix/commits/master/), each one for approach. The fifth commit is just for update `index.tsx.`
 
 | Date | Commit Message | Approach | Commit Hash |
 |------|----------------|----------|-------------|
