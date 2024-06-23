@@ -489,3 +489,7 @@ export default function MoviesClient() {
 `http://localhost:3000/movies-client`
 
 ![image](https://github.com/AlbertProfe/next-flix/assets/20115148/0553a3be-d205-4f7c-bbd9-ca7a546ef05c)
+
+`http://localhost:3000/`
+
+![image](https://github.com/AlbertProfe/next-flix/assets/20115148/c4f78678-01fb-4bee-9753-b7cda51bcad2)
