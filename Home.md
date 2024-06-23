@@ -95,6 +95,9 @@ npm run dev
 we'll find an `env.local.example` file. Let's rename this file to **env.local** and open it.
 This file contains one property that we'll need to fill out: `MONGODB_URI=<<<<<<<<`.
 
+> [!IMPORTANT]
+> credentials are placeholders
+
 ```xml
 user: albert
 password: 1111
