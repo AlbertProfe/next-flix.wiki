@@ -31,14 +31,17 @@ NextJS:
 
 # Tree-folder
 
-Initial state:
+Initial state (api):
 
 ![image](https://github.com/AlbertProfe/next-flix/assets/20115148/b4db9ca4-b9df-41d5-8fc1-25605a020387)
 
-Final state:
+Server/Client approach
 
 ![image](https://github.com/AlbertProfe/next-flix/assets/20115148/57b5cfb7-2dfd-4943-98b6-11dc6c744a72)
 
+Final state (data fetching from client):
+
+![image](https://github.com/AlbertProfe/next-flix/assets/20115148/88095da7-be94-4ec9-a7cf-8fa170ed9df1)
 
 A basic Next.js project structure for a tree folder project with MongoDB integration would include the following directories:
 
