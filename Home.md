@@ -118,7 +118,14 @@ appName: ClusterTest
 4. [Client Side Fetching](https://nextjs.org/docs/pages/building-your-application/data-fetching/client-side)
 
 
-- [4 commits](https://github.com/AlbertProfe/next-flix/commits/master/), each one for approach,
+- [4 commits](https://github.com/AlbertProfe/next-flix/commits/master/), each one for approach.
+
+| Date | Commit Message | Approach | Commit Hash |
+|------|----------------|----------|-------------|
+| Jun 23, 2024 | Client Side Data Fetching | Client Side Fetching | [3644947x](https://github.com/AlbertProfe/next-flix/tree/364494797808c3516929a63c6eaa9cc3549df728) |
+| Jun 21, 2024 | static movies | Next.js static generation (Server Side Rendering): getStaticProps() | [58dd5a6](https://github.com/AlbertProfe/next-flix/tree/58dd5a63a8195c9cc12eb8937ec6783c184620cf) |
+| Jun 18, 2024 | getServerSideProps strategy | Code Execution at Server and Client: getServerSideProps() | [9169535](https://github.com/AlbertProfe/next-flix/tree/9169535654ee01393767fd24fefd503347c01ca7) |
+| Jun 16, 2024 | first commit | API call function: API Route | [c8111bc](https://github.com/AlbertProfe/next-flix/tree/8111bcf460ddf6a23f90f4854fde92c280fb2a8f) |
 
 
 
