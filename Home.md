@@ -11,7 +11,7 @@
 - MongoDB Atlas ([sign up](https://www.mongodb.com/cloud/atlas/signup)).
 - A Vercel account ([sign up](https://vercel.com/)).
 - NodeJS 18+ (npm and npx)
-- NexJS 14 (Pages Router vs. App Router)
+- NexJS 14 (Pages Router vs. App Router) ```"version": "14.2.3```
 - [Sample Mflix Dataset](https://www.mongodb.com/docs/atlas/sample-data/sample-mflix/)
 - <mark>`pages` routing (not app/route)</mark>
 
@@ -180,13 +180,10 @@ export default clientPromise;
 
 | Date | Commit Message | Approach | Commit Hash |
 |------|----------------|----------|-------------|
-| Jun 23, 2024 | Client Side Data Fetching | Client Side Fetching | [3644947x](https://github.com/AlbertProfe/next-flix/tree/364494797808c3516929a63c6eaa9cc3549df728) |
-| Jun 21, 2024 | static movies | Next.js static generation (Server Side Rendering): getStaticProps() | [58dd5a6](https://github.com/AlbertProfe/next-flix/tree/58dd5a63a8195c9cc12eb8937ec6783c184620cf) |
-| Jun 18, 2024 | getServerSideProps strategy | Code Execution at Server and Client: getServerSideProps() | [9169535](https://github.com/AlbertProfe/next-flix/tree/9169535654ee01393767fd24fefd503347c01ca7) |
 | Jun 16, 2024 | first commit | API call function: API Route | [c8111bc](https://github.com/AlbertProfe/next-flix/tree/8111bcf460ddf6a23f90f4854fde92c280fb2a8f) |
-
-
-
+| Jun 18, 2024 | getServerSideProps strategy | Code Execution at Server and Client: getServerSideProps() | [9169535](https://github.com/AlbertProfe/next-flix/tree/9169535654ee01393767fd24fefd503347c01ca7) |
+| Jun 21, 2024 | static movies | Next.js static generation (Server Side Rendering): getStaticProps() | [58dd5a6](https://github.com/AlbertProfe/next-flix/tree/58dd5a63a8195c9cc12eb8937ec6783c184620cf) |
+| Jun 23, 2024 | Client Side Data Fetching | Client Side Fetching | [3644947x](https://github.com/AlbertProfe/next-flix/tree/364494797808c3516929a63c6eaa9cc3549df728) |
 
 ## API call function
 
