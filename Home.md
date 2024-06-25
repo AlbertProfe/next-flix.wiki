@@ -73,6 +73,12 @@ A basic Next.js project structure for a tree folder project with MongoDB integra
 
 **Prefetching**: The Link component, used to link together different pages, supports a prefetch prop which automatically prefetches page resources (including code missing due to code splitting) in the background.
 
+## Pages
+
+Before Next.js 13, the [Pages Router](https://nextjs.org/docs/pages) was the main way to create routes in Next.js.
+
+It used an **intuitive file-system router to map each file to a route**. The Pages Router is still supported in newer versions of Next.js, but we recommend migrating to the new [App Router](https://nextjs.org/docs/app) to leverage React's latest features.
+
 ## Create a project
 
 ```js
