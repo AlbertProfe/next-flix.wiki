@@ -11,7 +11,7 @@
 - MongoDB Atlas ([sign up](https://www.mongodb.com/cloud/atlas/signup)).
 - A Vercel account ([sign up](https://vercel.com/)).
 - NodeJS 18+ (npm and npx)
-- NexJS 14 (Pages Router vs. App Router) ```"version": "14.2.3"```
+- NexJS 14 (Pages Router vs. App Router, [upgrading Pages to Router](https://nextjs.org/docs/pages/building-your-application/upgrading/app-router-migration)) ```"version": "14.2.3"```
 - [Sample Mflix Dataset](https://www.mongodb.com/docs/atlas/sample-data/sample-mflix/)
 - <mark>`pages` routing (not app/route)</mark>
 
