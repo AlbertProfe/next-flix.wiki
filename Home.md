@@ -53,6 +53,9 @@ A basic Next.js project structure for a tree folder project with MongoDB integra
 7. `types`: This folder is used to store TypeScript definition files (with MongoDB & `mongodb.d.ts` file): here to define the types for your MongoDB models.
 
 
+![image](https://github.com/AlbertProfe/next-flix/assets/20115148/54dd903f-570a-4afa-97cf-fb5e486d68de)
+
+
 # NextJS
 
 > [!NOTE]
